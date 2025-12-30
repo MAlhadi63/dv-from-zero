@@ -1,0 +1,11 @@
+# Verilator build outputs
+obj_dir/
+*.vcd
+
+# Editor files
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
